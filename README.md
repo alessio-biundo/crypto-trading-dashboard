@@ -1,75 +1,52 @@
-# React + TypeScript + Vite
+# 📈 Crypto Trading Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern interactive dashboard for monitoring and analyzing the cryptocurrency market, developed with **React**, **TypeScript**, and **Vite**.
 
-Currently, two official plugins are available:
+The project includes advanced data visualization features, interactive charts, and a persistent drawing system for technical analysis directly on the charts.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Advanced Charts:** Real-time price performance visualization of major cryptocurrencies.
+* **Interactive Technical Analysis:** Integrated drawing tools on the chart to plot trend lines, support, and resistance lines.
+* **Data Persistence:** Drawings and customizations are automatically saved so you don't lose your work when the page loads.
+* **Professional Interface:** Dark and elegant UI optimized for trading, responsive and fast thanks to Vite.
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* **Frontend:** React (with Hooks and Context API for state management)
+* **Language:** TypeScript (for robust, typed code)
+* **Build Tool:** Vite (for ultra-fast development performance)
+* **Style:** CSS3 / Tailwind CSS (pixel-perfect and responsive interface)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🚀 How to Run the Project Locally
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+To test the application on your computer, follow these simple steps from the terminal:
 
+1. **Clone the repository:**
+```bash
+git clone [https://github.com/alessio-biundo/crypto-trading-dashboard.git](https://github.com/alessio-biundo/crypto-trading-dashboard.git)
+```
+2. **Enter the project folder:**
+```bash
+cd crypto-trading-dashboard
+```
+3. **Install the dependencies:**
+```bash
+npm install
+```
+4. **Start the development server:**
+```bash
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+The application will be available in your browser at `http://localhost:5173`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 👤 Author
 
-```
+* **Alessio Biundo** - [@alessio-biundo](https://github.com/alessio-biundo)
